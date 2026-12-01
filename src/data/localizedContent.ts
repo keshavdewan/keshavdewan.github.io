@@ -231,7 +231,7 @@ export const STACK_I18N: Record<Lang, StackColumn[]> = {
   fr: [
     {
       name: 'BI & Ingénierie Fabric',
-      tools: 'Power BI (PL-300) · Microsoft Fabric (DP-600) · DAX · Power Query',
+      tools: 'Power BI (PL-300) · Microsoft Fabric · DAX · Power Query',
       detail:
         'Modèles sémantiques Lakehouse et en étoile, Row-Level Security (RLS), filtrage dynamique, versionnement Git CI/CD et tableaux de bord KPI exécutifs.',
     },
@@ -257,7 +257,7 @@ export const STACK_I18N: Record<Lang, StackColumn[]> = {
   de: [
     {
       name: 'BI & Fabric Engineering',
-      tools: 'Power BI (PL-300) · Microsoft Fabric (DP-600) · DAX · Power Query',
+      tools: 'Power BI (PL-300) · Microsoft Fabric · DAX · Power Query',
       detail:
         'Lakehouse- und Star-Schema-Semantikmodelle, Row-Level Security (RLS), dynamische Filterung, Git CI/CD-Versionierung und Executive-KPI-Scorecards.',
     },

@@ -122,7 +122,7 @@ export const UI_COPY: Record<Lang, {
         'Business Intelligence, Microsoft Fabric, Python ETL, SQL and AI integration case studies by Keshav Dewan.',
       cvTitle: 'CV — Keshav Dewan | Business Intelligence & Data Analyst',
       cvDescription:
-        'Curriculum Vitae of Keshav Dewan — Business Intelligence & Data Analyst in Geneva, Switzerland (PL-300 & DP-600 Certified).',
+        'Curriculum Vitae of Keshav Dewan — Business Intelligence & Data Analyst in Geneva, Switzerland (Microsoft Certified: PL-300).',
     },
     nav: {
       home: 'Home',
@@ -139,7 +139,7 @@ export const UI_COPY: Record<Lang, {
     hero: {
       heading: 'Business Intelligence & Data Analyst',
       specialization: 'Power BI · SQL · Python · Microsoft Fabric · AI & Automation',
-      locationBadge: 'Geneva, Switzerland · Swiss work permit available · Microsoft Certified (PL-300 & DP-600)',
+      locationBadge: 'Geneva, Switzerland · Swiss work permit available · Microsoft Certified (PL-300)',
       intro1:
         'I am a Geneva-based Business Intelligence and Data Analyst with hands-on experience across UN reporting, Swiss tech, and enterprise ERP analytics, backed by earlier research and consulting work with Fortune 500 commercial clients.',
       intro2:
@@ -158,7 +158,7 @@ export const UI_COPY: Record<Lang, {
       viewCaseStudy: 'View Case Study →',
       stack: 'Tech Stack',
       stackIntro:
-        'PL-300 & DP-600 certified BI and Microsoft Fabric engineering paired with Python automation, relational SQL rigor, and grounded AI workflows — built for enterprise and humanitarian environments.',
+        'PL-300 certified BI and Microsoft Fabric engineering paired with Python automation, relational SQL rigor, and grounded AI workflows — built for enterprise and humanitarian environments.',
       stackLogosLabel: 'Core products & technologies',
       aboutMe: 'About Me',
       aboutParagraphs: [
@@ -195,7 +195,7 @@ export const UI_COPY: Record<Lang, {
       tagline:
         'Detailed case studies spanning enterprise BI semantic modelling, AI & RAG automation, UN SDG reporting, Python ETL pipelines and SQL analytics.',
       statsCases: 'Detailed case studies',
-      statsCert: 'Microsoft Certified (PL-300 & DP-600)',
+      statsCert: 'Microsoft Certified (PL-300)',
       statsLive: 'Live Power BI & Tableau reports',
       filterLabel: 'Filter projects by category',
       viewCaseStudy: 'View Case Study →',
@@ -256,7 +256,7 @@ export const UI_COPY: Record<Lang, {
         'Études de cas en Business Intelligence, Microsoft Fabric, ETL Python, SQL et intégration IA par Keshav Dewan.',
       cvTitle: 'CV — Keshav Dewan | Analyste Business Intelligence & Data',
       cvDescription:
-        'Curriculum Vitae de Keshav Dewan — Analyste Business Intelligence & Data à Genève, Suisse (Certifié PL-300 & DP-600).',
+        'Curriculum Vitae de Keshav Dewan — Analyste Business Intelligence & Data à Genève, Suisse (Certifié Microsoft PL-300).',
     },
     nav: {
       home: 'Accueil',
@@ -273,7 +273,7 @@ export const UI_COPY: Record<Lang, {
     hero: {
       heading: 'Analyste Business Intelligence & Data',
       specialization: 'Power BI · SQL · Python · Microsoft Fabric · IA & Automatisation',
-      locationBadge: 'Genève, Suisse · Permis de travail suisse · Certifié Microsoft (PL-300 & DP-600)',
+      locationBadge: 'Genève, Suisse · Permis de travail suisse · Certifié Microsoft (PL-300)',
       intro1:
         "Je suis Analyste Business Intelligence et Data basé à Genève, avec une expérience concrète dans le reporting ONU, la tech suisse et l'analytique ERP d'entreprise, complétée par un parcours antérieur en recherche et conseil auprès de clients commerciaux Fortune 500.",
       intro2:
@@ -292,7 +292,7 @@ export const UI_COPY: Record<Lang, {
       viewCaseStudy: "Voir l'étude de cas →",
       stack: 'Tech Stack',
       stackIntro:
-        "Certifications PL-300 & DP-600 en BI et Microsoft Fabric alliées à l'automatisation Python, au SQL relationnel et aux workflows IA ancrés — conçues pour les environnements d'entreprise et humanitaires.",
+        "Certification PL-300 en BI et ingénierie Microsoft Fabric alliées à l'automatisation Python, au SQL relationnel et aux workflows IA ancrés — conçues pour les environnements d'entreprise et humanitaires.",
       stackLogosLabel: 'Produits & technologies clés',
       aboutMe: 'À propos',
       aboutParagraphs: [
@@ -329,7 +329,7 @@ export const UI_COPY: Record<Lang, {
       tagline:
         'Études de cas détaillées en modélisation sémantique BI, automatisation IA & RAG, reporting ODD de l’ONU, pipelines ETL Python et analytique SQL.',
       statsCases: 'Études de cas détaillées',
-      statsCert: 'Certifié Microsoft (PL-300 & DP-600)',
+      statsCert: 'Certifié Microsoft (PL-300)',
       statsLive: 'Rapports Power BI & Tableau en ligne',
       filterLabel: 'Filtrer les projets par catégorie',
       viewCaseStudy: "Voir l'étude de cas →",
@@ -390,7 +390,7 @@ export const UI_COPY: Record<Lang, {
         'Fallstudien zu Business Intelligence, Microsoft Fabric, Python-ETL, SQL und KI-Integration von Keshav Dewan.',
       cvTitle: 'Lebenslauf — Keshav Dewan | Business Intelligence & Data Analyst',
       cvDescription:
-        'Lebenslauf von Keshav Dewan — Business Intelligence & Data Analyst in Genf, Schweiz (PL-300 & DP-600 zertifiziert).',
+        'Lebenslauf von Keshav Dewan — Business Intelligence & Data Analyst in Genf, Schweiz (Microsoft-zertifiziert: PL-300).',
     },
     nav: {
       home: 'Start',
@@ -407,7 +407,7 @@ export const UI_COPY: Record<Lang, {
     hero: {
       heading: 'Business Intelligence & Data Analyst',
       specialization: 'Power BI · SQL · Python · Microsoft Fabric · KI & Automatisierung',
-      locationBadge: 'Genf, Schweiz · Schweizer Arbeitsbewilligung · Microsoft-zertifiziert (PL-300 & DP-600)',
+      locationBadge: 'Genf, Schweiz · Schweizer Arbeitsbewilligung · Microsoft-zertifiziert (PL-300)',
       intro1:
         'Ich bin Business Intelligence und Data Analyst mit Sitz in Genf und bringe Praxiserfahrung aus UN-Reporting, Schweizer Tech-Unternehmen und Enterprise-ERP-Analytik mit — ergänzt durch frühere Forschungs- und Beratungstätigkeit für kommerzielle Fortune-500-Kunden.',
       intro2:
@@ -426,7 +426,7 @@ export const UI_COPY: Record<Lang, {
       viewCaseStudy: 'Fallstudie ansehen →',
       stack: 'Tech Stack',
       stackIntro:
-        'PL-300- & DP-600-zertifizierte BI- und Microsoft-Fabric-Expertise kombiniert mit Python-Automatisierung, relationalem SQL und fundierten KI-Workflows — entwickelt für Unternehmens- und UN-Umgebungen.',
+        'PL-300-zertifizierte BI- und Microsoft-Fabric-Expertise kombiniert mit Python-Automatisierung, relationalem SQL und fundierten KI-Workflows — entwickelt für Unternehmens- und UN-Umgebungen.',
       stackLogosLabel: 'Kernprodukte & Technologien',
       aboutMe: 'Über mich',
       aboutParagraphs: [
@@ -463,7 +463,7 @@ export const UI_COPY: Record<Lang, {
       tagline:
         'Detaillierte Fallstudien zu Enterprise-BI-Semantikmodellen, KI- & RAG-Automatisierung, UN-SDG-Reporting, Python-ETL-Pipelines und SQL-Analysen.',
       statsCases: 'Detaillierte Fallstudien',
-      statsCert: 'Microsoft-zertifiziert (PL-300 & DP-600)',
+      statsCert: 'Microsoft-zertifiziert (PL-300)',
       statsLive: 'Interaktive Power-BI- & Tableau-Berichte',
       filterLabel: 'Projekte nach Kategorie filtern',
       viewCaseStudy: 'Fallstudie ansehen →',

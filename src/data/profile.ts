@@ -144,7 +144,7 @@ export interface StackColumn {
 export const STACK_COLUMNS: StackColumn[] = [
   {
     name: 'BI & Fabric Engineering',
-    tools: 'Power BI (PL-300) · Microsoft Fabric (DP-600) · DAX · Power Query',
+    tools: 'Power BI (PL-300) · Microsoft Fabric · DAX · Power Query',
     detail:
       'Lakehouse and star-schema semantic models, Row-Level Security (RLS), dynamic filtering, Git CI/CD versioning, and executive KPI scorecards.',
   },
