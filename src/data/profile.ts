@@ -185,6 +185,11 @@ export const BRAND_PILLARS = [
 
 export const EDUCATION = [
   {
+    degree: 'Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)',
+    institution: 'Microsoft Certification',
+    detail: 'Certified in designing, implementing, and managing enterprise Microsoft Fabric analytics solutions, lakehouses, and semantic models.',
+  },
+  {
     degree: 'Microsoft Certified: Power BI Data Analyst Associate (PL-300)',
     institution: 'Microsoft Certification',
     detail: 'Certified in preparing, modelling, visualizing, analyzing and governing enterprise Power BI data assets.',
@@ -220,7 +225,7 @@ export const TARGET_ROLES = [
 export const SKILL_GROUPS = [
   {
     name: 'BI & Visualization',
-    items: 'Power BI (PL-300), Microsoft Fabric, DAX, Power Query, Report Builder, Tableau, Amazon QuickSight, Looker Studio',
+    items: 'Power BI (PL-300), Microsoft Fabric (DP-600), DAX, Power Query, Report Builder, Tableau, Amazon QuickSight, Looker Studio',
   },
   {
     name: 'Programming & Databases',

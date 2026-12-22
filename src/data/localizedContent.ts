@@ -299,12 +299,14 @@ export const BRAND_PILLARS_I18N: Record<Lang, typeof BRAND_PILLARS> = {
 export const EDUCATION_I18N: Record<Lang, typeof EDUCATION> = {
   en: EDUCATION,
   fr: [
+    { degree: 'Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)', institution: 'Certification Microsoft', detail: 'Certification sur la conception, mise en œuvre et gestion de solutions analytiques Microsoft Fabric, Lakehouse et modèles sémantiques.' },
     { degree: 'Microsoft Certified: Power BI Data Analyst Associate (PL-300)', institution: 'Certification Microsoft', detail: 'Certification sur la préparation, modélisation, visualisation et gouvernance de données Power BI.' },
     { degree: 'Certification Data Analyst', institution: 'CareerFoundry, Allemagne', detail: 'Formation intensive par projets en SQL, Python, Excel avancé, Tableau et Power BI.' },
     { degree: 'Master en gestion avancée de la construction', institution: 'NICMAR, Inde', detail: '2014–2016 · Planification quantitative, gestion commerciale et économie des infrastructures.' },
     { degree: 'Bachelor en ingénierie', institution: 'MDU, Inde', detail: '2008–2012 · Fondamentaux d’ingénierie, pensée systémique et mathématiques appliquées.' },
   ],
   de: [
+    { degree: 'Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)', institution: 'Microsoft-Zertifizierung', detail: 'Zertifiziert für Konzeption, Implementierung und Betrieb von Microsoft-Fabric-Analyselösungen, Lakehouses und Semantikmodellen.' },
     { degree: 'Microsoft Certified: Power BI Data Analyst Associate (PL-300)', institution: 'Microsoft-Zertifizierung', detail: 'Zertifiziert in Datenaufbereitung, Modellierung, Visualisierung und Governance mit Power BI.' },
     { degree: 'Data Analyst Zertifizierung', institution: 'CareerFoundry, Deutschland', detail: 'Projektbasiertes Intensivprogramm in SQL, Python, Advanced Excel, Tableau und Power BI.' },
     { degree: 'Master in Advanced Construction Management', institution: 'NICMAR, Indien', detail: '2014–2016 · Quantitative Projektplanung, kaufmännisches Management und Infrastrukturökonomie.' },
@@ -339,14 +341,14 @@ export const TARGET_ROLES_I18N: Record<Lang, string[]> = {
 export const SKILLS_I18N: Record<Lang, typeof SKILL_GROUPS> = {
   en: SKILL_GROUPS,
   fr: [
-    { name: 'BI & Visualisation', items: 'Power BI (PL-300), Microsoft Fabric, DAX, Power Query, Report Builder, Tableau, Amazon QuickSight, Looker Studio' },
+    { name: 'BI & Visualisation', items: 'Power BI (PL-300), Microsoft Fabric (DP-600), DAX, Power Query, Report Builder, Tableau, Amazon QuickSight, Looker Studio' },
     { name: 'Programmation & Bases de données', items: 'Python, Pandas, SQL, PostgreSQL, DBeaver, Supabase' },
     { name: 'Data Engineering & Gouvernance', items: 'Pipelines ETL/ELT, Modélisation en étoile, AWS Lambda, Row-Level Security (RLS), Validation & Audits' },
     { name: 'IA & Automatisation intelligente', items: 'LLMs, Architecture RAG, Model Context Protocol (MCP), Prompt Engineering, API REST & Webhooks, Développement assisté par IA (Claude, ChatGPT, Gemini)' },
     { name: 'Développement & Collaboration', items: 'Render, Git, CI/CD, VS Code, Antigravity, Documentation technique, Coordination parties prenantes' },
   ],
   de: [
-    { name: 'BI & Visualisierung', items: 'Power BI (PL-300), Microsoft Fabric, DAX, Power Query, Report Builder, Tableau, Amazon QuickSight, Looker Studio' },
+    { name: 'BI & Visualisierung', items: 'Power BI (PL-300), Microsoft Fabric (DP-600), DAX, Power Query, Report Builder, Tableau, Amazon QuickSight, Looker Studio' },
     { name: 'Programmierung & Datenbanken', items: 'Python, Pandas, SQL, PostgreSQL, DBeaver, Supabase' },
     { name: 'Data Engineering & Governance', items: 'ETL/ELT-Pipelines, Star-Schema-Modellierung, AWS Lambda, Row-Level Security (RLS), Datenvalidierung & Audits' },
     { name: 'KI & Intelligente Automatisierung', items: 'LLMs, RAG-Architektur, Model Context Protocol (MCP), Prompt Engineering, REST-APIs & Webhooks, KI-gestützte Entwicklung (Claude, ChatGPT, Gemini)' },
